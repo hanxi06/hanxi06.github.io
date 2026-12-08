@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal website of Hanxi Li, an XJTLU data science student exploring AI products, robotics, and augmented reality.">
+  <meta name="theme-color" content="#2f2532">
+  <title>Hanxi Li · Personal Website</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portrait.js" defer></script>
+  <script src="projects.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="home">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#home">Hanxi Li <span lang="zh">李菡溪</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="greeting">Hi, I’m</p>
+          <h1 id="headline">Hanxi Li<span lang="zh">李菡溪</span></h1>
+          <p class="intro">I study data science at XJTLU and enjoy figuring out where AI can make a product genuinely easier to use.</p>
+          <a class="button" href="#about">A little about me</a>
+        </div>
+        <figure class="portrait">
+          <div class="portrait-frame" role="img" aria-label="Illustrated portrait of Hanxi, with a varsity jacket and playful stickers">
+            <img class="portrait-still" src="assets/hanxi-portrait.png" width="1254" height="1254" alt="" fetchpriority="high">
+            <img class="portrait-frames" src="assets/hanxi-expressions.png" width="1774" height="887" alt="" aria-hidden="true" decoding="async">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="about wrap section" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <h2 id="about-title">A little about me</h2>
+        <p>I’m a Data Science and Big Data Technology undergraduate at Xi’an Jiaotong-Liverpool University. I’m interested in AI product development, especially how teams choose a technical approach, test it with real users, and improve it after launch.</p>
+        <p>I’ve helped launch a campus mini program, field-tested robot perception, and compared pose-tracking approaches for an AR fitting concept.</p>
+      </div>
+      <ol class="timeline" aria-label="Education and experience">
+        <li>
+          <span class="date">Sep 2024–Jun 2028 (expected)</span>
+          <div><h3>XJTLU</h3><p>Undergraduate · Data Science and Big Data Technology</p></div>
+        </li>
+        <li>
+          <span class="date">Jun–Aug 2025</span>
+          <div>
+            <h3>Shanghai Airlines</h3>
+            <p><strong>Intern · Operations Control Department</strong></p>
+            <p>I compiled flight punctuality data and prepared daily Excel reports to help the operations team identify delay patterns. I also collected images and text for operations briefings, drafted early versions, and helped build a database for reviewing operational disruptions.</p>
+          </div>
+        </li>
+        <li>
+          <span class="date">Summer 2026</span>
+          <div><h3>SURF Robotics Research</h3><p>Vision deployment, stereo depth experiments, and field validation</p></div>
+        </li>
+        <li>
+          <span class="date">Launched summer 2026</span>
+          <div><h3>Xipoo Campus</h3><p>Product planning, frontend and API collaboration, launch, and operations</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="files">
+          <article class="file file-xipoo">
+            <button type="button" class="file-open" data-project="xipoo-case" aria-haspopup="dialog" aria-labelledby="xipoo-card">
+              <span class="file-art xipoo-art">
+                <img src="assets/xipoo-import.png" width="620" height="1170" alt="" loading="lazy">
+                <img src="assets/xipoo-schedule.png" width="620" height="1170" alt="" loading="lazy">
+              </span>
+              <span class="file-title"><span class="kind">Live WeChat Mini Program</span><span class="file-name" id="xipoo-card">Xipoo Campus</span><span class="open-label">View project</span></span>
+            </button>
+          </article>
+          <article class="file file-surf">
+            <button type="button" class="file-open" data-project="surf-case" aria-haspopup="dialog" aria-labelledby="surf-card">
+              <span class="file-art"><img src="assets/surf-field-test.jpg" width="960" height="432" alt="" loading="lazy"></span>
+              <span class="file-title"><span class="kind">XJTLU SURF 2026</span><span class="file-name" id="surf-card">Outdoor following robot</span><span class="open-label">View project</span></span>
+            </button>
+          </article>
+          <article class="file file-hanfu">
+            <button type="button" class="file-open" data-project="hanfu-case" aria-haspopup="dialog" aria-labelledby="hanfu-card">
+              <span class="file-art"><img src="assets/hanfu.png" width="1376" height="768" alt="" loading="lazy"></span>
+              <span class="file-title"><span class="kind">AR concept study</span><span class="file-name" id="hanfu-card">Hanfu Realm</span><span class="open-label">View project</span></span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="case case-xipoo" id="xipoo-case" aria-labelledby="xipoo-heading">
+      <header class="case-bar">
+        <span>Live WeChat Mini Program</span>
+        <form method="dialog"><button class="case-close" autofocus>Close <span aria-hidden="true">×</span></button></form>
+      </header>
+      <div class="case-content">
+        <div class="case-lead">
+          <h2 id="xipoo-heading">Xipoo Campus <span lang="zh">吸噗</span></h2>
+          <p>From timetable screenshots to a schedule students can use, share with permission, and update with campus events.</p>
+        </div>
+        <div class="case-gallery phones">
+          <figure><img src="assets/xipoo-import.png" width="620" height="1170" alt="The timetable import review screen"><figcaption>Review timetable data before import</figcaption></figure>
+          <figure><img src="assets/xipoo-schedule.png" width="620" height="1170" alt="The mini program’s personal schedule"><figcaption>View the imported personal schedule</figcaption></figure>
+          <figure><img src="assets/xipoo-events.png" width="620" height="1170" alt="The campus activity discovery screen" loading="lazy"><figcaption>Discover campus events</figcaption></figure>
+        </div>
+        <div class="case-notes">
+          <section><h3>The problem</h3><p>Timetables lived in screenshots, meeting times were negotiated in chats, and event announcements were scattered. Xipoo brought those activities into one campus schedule.</p></section>
+          <section><h3>What I did</h3><p>I participated across the product lifecycle. I helped discuss student needs, prioritize features, and plan flows, then contributed to AI-assisted frontend work, API coordination, integration testing, and debugging. After launch, I helped maintain and promote the mini program and brought user feedback into iteration discussions.</p></section>
+          <section><h3>What shipped</h3><p>The team launched the WeChat Mini Program in summer 2026. The flow connects timetable recognition and review, personal schedules, permission-based availability sharing, and campus event discovery.</p></section>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="case case-surf" id="surf-case" aria-labelledby="surf-heading">
+      <header class="case-bar">
+        <span>XJTLU Summer Undergraduate Research Fellowship · 2026</span>
+        <form method="dialog"><button class="case-close" autofocus>Close <span aria-hidden="true">×</span></button></form>
+      </header>
+      <div class="case-content">
+        <div class="case-lead">
+          <h2 id="surf-heading">Outdoor following robot</h2>
+          <p>A field-tested research prototype that uses gestures and person re-identification to follow a designated person outdoors.</p>
+        </div>
+        <div class="case-gallery landscape">
+          <figure><img src="assets/surf-field-test.jpg" width="960" height="432" alt="Camera, depth, and occupancy map views in the field-test dashboard"><figcaption>On-board perception dashboard during a field trial</figcaption></figure>
+          <figure><img src="assets/surf-following.jpg" width="960" height="432" alt="A second moment from the outdoor robot test recording" loading="lazy"><figcaption>Another moment from the same outdoor test recording</figcaption></figure>
+        </div>
+        <div class="case-notes">
+          <section><h3>The research question</h3><p>Could an outdoor robot recognize a gesture, keep tracking the intended person, and stop safely when a process failed? The team combined an NVIDIA Jetson platform, stereo vision, person detection and re-identification, and obstacle sensing.</p></section>
+          <section><h3>What I did</h3><p>I helped deploy and debug YOLO-based person detection, explored how stereo disparity estimates distance and lateral offset, and examined how structured target information passed from perception to control. I also assisted with Python and C++ changes, parameter tuning, field tests, and documentation.</p></section>
+          <section><h3>Team test results</h3><p>Median pose inference on the Jetson GPU took <strong>9.19 ms</strong>. The CPU reference and GPU backend matched on <strong>17 of 17</strong> pose keypoints. The slowest observed safe stop after injected process loss was <strong>0.894 s</strong>.</p></section>
+        </div>
+        <figure class="case-poster">
+          <a href="assets/surf-poster.jpg" target="_blank" rel="noopener"><img src="assets/surf-poster.jpg" width="1280" height="1812" alt="2026 SURF team poster with outdoor test images and measurement summaries" loading="lazy"></a>
+          <figcaption>Team research poster · select to open the full image in a new tab</figcaption>
+        </figure>
+      </div>
+    </dialog>
+
+    <dialog class="case case-hanfu" id="hanfu-case" aria-labelledby="hanfu-heading">
+      <header class="case-bar">
+        <span>AR concept study</span>
+        <form method="dialog"><button class="case-close" autofocus>Close <span aria-hidden="true">×</span></button></form>
+      </header>
+      <div class="case-content">
+        <div class="case-lead">
+          <h2 id="hanfu-heading">Hanfu Realm</h2>
+          <p>An AR fitting mirror concept for trying on traditional Hanfu, with a focus on real-time pose tracking on resource-constrained hardware.</p>
+        </div>
+        <div class="case-gallery landscape hanfu-gallery">
+          <figure><img src="assets/hanfu.png" width="1376" height="768" alt="Concept illustration of a Hanfu fitting mirror in an exhibition"><figcaption>Fitting-mirror concept from the team presentation</figcaption></figure>
+          <figure><a href="assets/hanfu-competitors.png" target="_blank" rel="noopener"><img src="assets/hanfu-competitors.png" width="4772" height="3560" alt="Team comparison of AR fitting and related alternatives" loading="lazy"></a><figcaption>Competitor comparison from the team presentation · open full image</figcaption></figure>
+        </div>
+        <div class="case-notes">
+          <section><h3>Product question</h3><p>Could visitors preview a Hanfu outfit before committing to a physical fitting? The team explored a mirror experience for cultural venues and compared it with other ways to try on and explore garments.</p></section>
+          <section><h3>What I did</h3><p>I co-developed the competitive analysis and compared MediaPipe, TensorFlow.js MoveNet, and depth-camera approaches for tracking responsiveness, accuracy, and deployment effort. I tested the binding of 33 pose landmarks in MediaPipe Studio.</p></section>
+          <section><h3>What we learned</h3><p>The landmark test informed our assessment of how a virtual garment could align with body movement. The work produced a concept and a technical feasibility assessment.</p></section>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <h2 id="contact-title">Let’s talk.</h2>
+        <div>
+          <p>I’m interested in AI product and technical product internship opportunities.</p>
+          <address class="contact-links">
+            <div><span>Personal email</span><a href="mailto:hanxili06@gmail.com">hanxili06@gmail.com</a></div>
+            <div><span>University email</span><a href="mailto:Hanxi.Li24@student.xjtlu.edu.cn">Hanxi.Li24@student.xjtlu.edu.cn</a></div>
+            <div><span>Phone</span><a href="tel:+8615114819568">+86 15114819568</a></div>
+            <div><span>GitHub</span><a href="https://github.com/hanxi06">@hanxi06</a></div>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Hanxi Li <span lang="zh">李菡溪</span></span>
+    <a href="#home">Back to top</a>
+  </footer>
+</body>
+</html>
